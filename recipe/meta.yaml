@@ -1,5 +1,5 @@
 {% set name = "bitmath" %}
-{% set version = "2.0.1" %}
+{% set version = "2.1.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/bitmath-{{ version }}.tar.gz
-  sha256: ebc87550d662f7891a481b53f25f6259dbd279bbdc85cf926202e1b7548f3dbd
+  sha256: 56f2cda86b1f0aa6470f4aaa90f82ef029f0e16c31b66f0fdd9d67613bc5e9f0
 
 build:
   entry_points:
